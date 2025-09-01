@@ -1,0 +1,10 @@
+tasks:
+  - name: Install Flutter
+    init: |
+      git clone https://github.com/flutter/flutter.git --depth 1
+      export PATH="$PATH:`pwd`/flutter/bin"
+      flutter precache
+      flutter doctor
+    command: |
+      export PATH="$PATH:`pwd`/flutter/bin"
+      gp sync-done flutter
